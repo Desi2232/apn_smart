@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "799743577542",
+    "project_id": "digitalfarming-4661e",
+    "storage_bucket": "digitalfarming-4661e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799743577542:android:058e806dff3ab7a6f076c7",
+        "android_client_info": {
+          "package_name": "by.desi.palmsmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8a0mTcPVIqtej-XxjGj4HghxDIg7hF8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799743577542:android:1792026bd31ce7eaf076c7",
+        "android_client_info": {
+          "package_name": "com.mycompany.digitalfarming"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8a0mTcPVIqtej-XxjGj4HghxDIg7hF8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
